@@ -12,7 +12,10 @@ This project is currently in its initial learning and development stage. No vers
 
 Please do not post passwords, API keys, access tokens, personal information, or private customer data in public issues.
 
+
+
 For a concern about this repository, use GitHub's private vulnerability reporting feature if it is enabled for this repository. Otherwise, contact the repository owner through an appropriate private channel. Include:
+
 - A brief description of the concern.
 - The affected file or feature.
 - Safe steps to reproduce using a local copy or fictional data, if possible.
