@@ -5,6 +5,19 @@
 
 Shadow AI is a learning and development project. It is not an unauthorized hacking toolkit.
 
+## NOVA AI Accessible Community
+
+We are also developing a beginner-friendly learning community focused on AI, computer skills, accessible creative design, cybersecurity basics, and remote-work readiness.
+
+**Start here:** [NOVA AI Accessible Community](community/README.md)
+
+- [Welcome and getting started](community/START_HERE.md)
+- [Community guidelines](community/COMMUNITY_GUIDELINES.md)
+- [Accessibility goals and feedback](community/ACCESSIBILITY.md)
+- [Beginner learning path](community/LEARNING_PATH.md)
+
+This is an early-stage educational project, not a registered charity, job-placement service, or official partnership. We aim to make learning welcoming, flexible, and accessible.
+
 ## Meet the AI agent team
 
 The custom agent profiles are stored in `.github/agents/`. Each profile gives GitHub-compatible AI agent tools a focused role and working agreement.
