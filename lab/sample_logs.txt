@@ -1,0 +1,7 @@
+2026-12-01T09:00:00Z event=login_success user=demo source=192.0.2.10
+2026-12-01T09:01:00Z event=login_failed user=demo source=192.0.2.20
+2026-12-01T09:01:10Z event=login_failed user=demo source=192.0.2.20
+2026-12-01T09:01:20Z event=login_failed user=demo source=192.0.2.20
+2026-12-01T09:01:30Z event=login_failed user=demo source=192.0.2.20
+2026-12-01T09:01:40Z event=login_failed user=demo source=192.0.2.20
+2026-12-01T09:05:00Z event=file_access user=demo source=192.0.2.10
